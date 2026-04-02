@@ -33,6 +33,8 @@ The **Symbol Kinds** view appears in the Explorer sidebar and lists all 26 Symbo
 - TypeParameter (26)
 - Variable (13)
 
+![Here's how it looks](https://raw.githubusercontent.com/mrlacey/VSCodeSymbolKindView/main/Screenshot.png)
+
 ## Requirements
 
 VS Code 1.75.0 or higher.
