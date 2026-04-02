@@ -35,8 +35,12 @@ class SymbolKindItem extends vscode.TreeItem {
     constructor(name: string, value: number) {
         super(`${name} (${value})`, vscode.TreeItemCollapsibleState.None);
         this.tooltip = `SymbolKind.${name} = ${value}`;
-        this.description = String(value);
+        this.iconPath = new vscode.ThemeIcon(getSymbolIconId(name));
     }
+}
+
+function getSymbolIconId(kindName: string): string {
+    return `symbol-${kindName.replace(/([a-z])([A-Z])/g, '$1-$2').toLowerCase()}`;
 }
 
 class SymbolKindTreeDataProvider implements vscode.TreeDataProvider<SymbolKindItem> {
